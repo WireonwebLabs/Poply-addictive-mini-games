@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Poply-addictive-mini-games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Poply-addictive-mini-games/total?style=flat-square" alt="Downloads" /></p>
 
-**Poply** — Play endless casual games anytime. Fun, relaxing & addictive mini games!
+**Poply** — Gioca a infiniti giochi casuali in qualsiasi momento. Mini giochi divertenti, rilassanti e avvincenti!
 
-[**⬇ Download Poply APK**](https://github.com/WireonwebLabs/Poply-addictive-mini-games/releases/download/v15/Poply-v15.apk) · [Tutte le versioni](https://github.com/WireonwebLabs/Poply-addictive-mini-games/releases) · [Sito web](https://wireonweblabs.netlify.app/app/poply)
+[**⬇ Scarica Poply APK**](https://github.com/WireonwebLabs/Poply-addictive-mini-games/releases/download/v15/Poply-v15.apk) · [Tutte le versioni](https://github.com/WireonwebLabs/Poply-addictive-mini-games/releases) · [Sito web](https://wireonweblabs.netlify.app/app/poply)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Poply banner" />
@@ -21,11 +21,11 @@
 
 ## Funzionalità
 
-- **Accessible Controls:** Super easy to play and navigate, making it a great choice for all players.
-- **Vibrant Visuals:** Enjoy colorful graphics paired with smooth, satisfying gameplay mechanics.
-- **Offline Support:** No active internet connection required for the majority of the games.
-- **Shared Leaderboards:** Challenge your friends and track your high scores on global leaderboards.
-- **Structured Progress:** Completely free to play with transparent in-game rewards.
+- **Controlli accessibili:** Super facile da giocare e navigare, il che lo rende un'ottima scelta per tutti i giocatori.
+- **Immagini vibranti:** Goditi una grafica colorata abbinata a meccaniche di gioco fluide e soddisfacenti.
+- **Supporto non in linea:** Per la maggior parte dei giochi non è richiesta alcuna connessione Internet attiva.
+- **Classifiche condivise:** Sfida i tuoi amici e monitora i tuoi punteggi più alti nelle classifiche globali.
+- **Progresso strutturato:** Completamente gratuito con premi di gioco trasparenti.
 
 ## Come installare
 
@@ -38,4 +38,4 @@
 
 Creato da [WireonwebLabs](https://wireonweblabs.netlify.app) · Supporto: wireonweblabs@gmail.com
 
-<sub>Parole chiave: poply, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>Parole chiave: popo, casual e sportivo, giochi Android, giochi mobili, scaricare l'apk</sub>

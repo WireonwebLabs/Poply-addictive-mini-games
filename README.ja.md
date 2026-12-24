@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Poply-addictive-mini-games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Poply-addictive-mini-games/total?style=flat-square" alt="Downloads" /></p>
 
-**Poply** — Play endless casual games anytime. Fun, relaxing & addictive mini games!
+**Poply** — いつでも無限のカジュアル ゲームをプレイできます。楽しくてリラックスできる、中毒性のあるミニゲーム!
 
-[**⬇ Download Poply APK**](https://github.com/WireonwebLabs/Poply-addictive-mini-games/releases/download/v15/Poply-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/Poply-addictive-mini-games/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/poply)
+[**⬇ Poply APK をダウンロード**](https://github.com/WireonwebLabs/Poply-addictive-mini-games/releases/download/v15/Poply-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/Poply-addictive-mini-games/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/poply)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Poply banner" />
@@ -21,11 +21,11 @@
 
 ## 主な機能
 
-- **Accessible Controls:** Super easy to play and navigate, making it a great choice for all players.
-- **Vibrant Visuals:** Enjoy colorful graphics paired with smooth, satisfying gameplay mechanics.
-- **Offline Support:** No active internet connection required for the majority of the games.
-- **Shared Leaderboards:** Challenge your friends and track your high scores on global leaderboards.
-- **Structured Progress:** Completely free to play with transparent in-game rewards.
+- **アクセシブルなコントロール:** プレイも操作も非常に簡単なので、すべてのプレイヤーにとって最適です。
+- **鮮やかなビジュアル:** カラフルなグラフィックとスムーズで満足のいくゲームプレイの仕組みをお楽しみください。
+- **オフラインサポート:** ほとんどのゲームではアクティブなインターネット接続は必要ありません。
+- **共有リーダーボード:** 友達に挑戦し、グローバル リーダーボードでハイスコアを追跡しましょう。
+- **構造化された進捗状況:** 完全に無料でプレイでき、透明なゲーム内報酬が提供されます。
 
 ## インストール方法
 

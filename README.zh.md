@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Poply-addictive-mini-games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Poply-addictive-mini-games/total?style=flat-square" alt="Downloads" /></p>
 
-**Poply** — Play endless casual games anytime. Fun, relaxing & addictive mini games!
+**Poply** — 随时玩无尽的休闲游戏。有趣、轻松、令人上瘾的迷你游戏！
 
-[**⬇ Download Poply APK**](https://github.com/WireonwebLabs/Poply-addictive-mini-games/releases/download/v15/Poply-v15.apk) · [全部版本](https://github.com/WireonwebLabs/Poply-addictive-mini-games/releases) · [官方网站](https://wireonweblabs.netlify.app/app/poply)
+[**⬇ 下载 Poply APK**](https://github.com/WireonwebLabs/Poply-addictive-mini-games/releases/download/v15/Poply-v15.apk) · [全部版本](https://github.com/WireonwebLabs/Poply-addictive-mini-games/releases) · [官方网站](https://wireonweblabs.netlify.app/app/poply)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Poply banner" />
@@ -21,11 +21,11 @@
 
 ## 功能亮点
 
-- **Accessible Controls:** Super easy to play and navigate, making it a great choice for all players.
-- **Vibrant Visuals:** Enjoy colorful graphics paired with smooth, satisfying gameplay mechanics.
-- **Offline Support:** No active internet connection required for the majority of the games.
-- **Shared Leaderboards:** Challenge your friends and track your high scores on global leaderboards.
-- **Structured Progress:** Completely free to play with transparent in-game rewards.
+- **无障碍控制:** 超级容易玩和导航，使其成为所有玩家的绝佳选择。
+- **充满活力的视觉效果:** 享受色彩缤纷的图形和流畅、令人满意的游戏机制。
+- **离线支持:** 大多数游戏不需要有效的互联网连接。
+- **共享排行榜:** 挑战你的朋友并在全球排行榜上追踪你的高分。
+- **结构化进展:** 完全免费游玩，游戏内奖励透明。
 
 ## 安装方法
 
@@ -38,4 +38,4 @@
 
 开发团队 [WireonwebLabs](https://wireonweblabs.netlify.app) · 支持邮箱: wireonweblabs@gmail.com
 
-<sub>关键词: poply, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>关键词: poply, 休闲和运动, 安卓游戏, 手机游戏, apk下载</sub>
